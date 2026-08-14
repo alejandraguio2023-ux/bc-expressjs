@@ -1,0 +1,82 @@
+[
+  {
+    "id": "C001",
+    "name": "Sofía Martínez",
+    "category": "Pre-Kínder",
+    "price": 850000,
+    "stock": 4,
+    "active": true
+  },
+  {
+    "id": "C002",
+    "name": "Samuel Torres",
+    "category": "Pre-Kínder",
+    "price": 820000,
+    "stock": 5,
+    "active": true
+  },
+  {
+    "id": "C003",
+    "name": "Valentina Gómez",
+    "category": "Kínder A",
+    "price": 900000,
+    "stock": 5,
+    "active": true
+  },
+  {
+    "id": "C004",
+    "name": "Juan Esteban Ruiz",
+    "category": "Kínder A",
+    "price": 900000,
+    "stock": 6,
+    "active": true
+  },
+  {
+    "id": "C005",
+    "name": "Isabella Rodríguez",
+    "category": "Kínder B",
+    "price": 880000,
+    "stock": 5,
+    "active": true
+  },
+  {
+    "id": "C006",
+    "name": "Tomás Herrera",
+    "category": "Kínder B",
+    "price": 880000,
+    "stock": 6,
+    "active": true
+  },
+  {
+    "id": "C007",
+    "name": "Mariana López",
+    "category": "Transición",
+    "price": 950000,
+    "stock": 6,
+    "active": true
+  },
+  {
+    "id": "C008",
+    "name": "Gabriel Castro",
+    "category": "Transición",
+    "price": 950000,
+    "stock": 6,
+    "active": true
+  },
+  {
+    "id": "C009",
+    "name": "Luciana Pérez",
+    "category": "Maternal",
+    "price": 780000,
+    "stock": 3,
+    "active": true
+  },
+  {
+    "id": "C010",
+    "name": "Martín Díaz",
+    "category": "Maternal",
+    "price": 780000,
+    "stock": 3,
+    "active": false
+  }
+]
